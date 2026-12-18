@@ -1,0 +1,6 @@
+{
+  "name": "SegurosUY — Guía de Seguros de Uruguay",
+  "description": "Todas las compañías de seguros de Uruguay: pólizas, coberturas, contacto, deducible, asistencia en carretera y guía inmediata ante choques.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
